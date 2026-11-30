@@ -9,6 +9,7 @@ type T = Dictionary;
 export function Companion({ t, cta }: { t: T["companion"]; cta: string }) {
   return (
     <FeatureBlock
+      id="example"
       eyebrow={t.eyebrow}
       title={t.title}
       points={t.points}
@@ -107,7 +108,7 @@ export function Helpers({ t }: { t: T["helpers"] }) {
 
 export function Safety({ t }: { t: T["safety"] }) {
   return (
-    <section id="safety" className="wrap py-6 md:py-8" aria-labelledby="safety-title">
+    <section id="safety" className="wrap scroll-mt-24 py-6 md:py-8" aria-labelledby="safety-title">
       <div className="grid gap-10 overflow-hidden rounded-xl bg-ink p-6 text-white sm:p-10 md:grid-cols-[1.1fr_1fr] md:items-center md:gap-14 md:p-14">
         <div className="reveal">
           <span className="eyebrow text-white/75"><Phone className="size-4 text-sole" />{t.eyebrow}</span>

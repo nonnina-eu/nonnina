@@ -3,6 +3,7 @@ import { clientIp, jsonError, parseJson } from "@/lib/api";
 import { rateLimit } from "@/lib/rate-limit";
 import { waitlistSchema } from "@/lib/validation";
 import { addToWaitlist } from "@/lib/waitlist";
+import { notifyWaitlistSignup } from "@/lib/waitlist-notify";
 
 export const runtime = "nodejs";
 export const dynamic = "force-dynamic";
@@ -21,6 +22,9 @@ export async function POST(request: Request) {
   // addToWaitlist only resolves once the entry is stored (Supabase or the logged fallback).
   try {
     const result = await addToWaitlist(parsed.data);
+    notifyWaitlistSignup(parsed.data, result.created, { referer: request.headers.get("referer") }).catch((e) =>
+      console.error("[waitlist] notify:", e instanceof Error ? e.message : e),
+    );
     return NextResponse.json({ ok: true, created: result.created }, { status: result.created ? 201 : 200 });
   } catch (e) {
     console.error("[waitlist] sign-up not saved:", e instanceof Error ? e.message : e);

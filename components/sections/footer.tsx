@@ -1,8 +1,6 @@
-import Link from "next/link";
 import { Logo } from "../brand";
 import { LanguageSwitcher } from "../language-switcher";
 import { localePath, type Dictionary, type Locale } from "@/lib/i18n";
-import { appDemoUrl } from "@/lib/site";
 import { LEGAL_DOCS, getLegal, legalPath } from "@/lib/legal";
 import { CookieSettingsButton } from "../cookie-banner";
 
@@ -21,10 +19,9 @@ export function Footer({ t, nav, locale, cookies }: { t: Dictionary["footer"]; n
         <nav aria-label={t.product} className="grid content-start gap-2.5 text-[0.9375rem]">
           <p className="mb-1 font-extrabold">{t.product}</p>
           <a href={`${home}#how`} className="text-muted hover:text-ink">{nav.how}</a>
+          <a href={`${home}#example`} className="text-muted hover:text-ink">{nav.families}</a>
+          <a href={`${home}#families`} className="text-muted hover:text-ink">{nav.familyArea}</a>
           <a href={`${home}#safety`} className="text-muted hover:text-ink">{nav.safety}</a>
-          <a href={`${home}#families`} className="text-muted hover:text-ink">{nav.families}</a>
-          <a href={`${home}#helpers`} className="text-muted hover:text-ink">{nav.helpers}</a>
-          <Link href={appDemoUrl()} className="text-muted hover:text-ink" rel="noopener">{t.demo}</Link>
         </nav>
         <div className="grid content-start gap-2.5 text-[0.9375rem]">
           <p className="mb-1 font-extrabold">{t.company}</p>

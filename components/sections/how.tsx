@@ -5,7 +5,7 @@ import type { Dictionary } from "@/lib/i18n";
 export function HowItWorks({ t }: { t: Dictionary["how"] }) {
   const icons = [Mic, Heart, Bell];
   return (
-    <section id="how" className="bg-latte py-16 md:py-28" aria-labelledby="how-title">
+    <section id="how" className="scroll-mt-24 bg-latte py-16 md:py-28" aria-labelledby="how-title">
       <div className="wrap">
         <SectionHeading id="how-title" eyebrow={t.eyebrow} title={t.title} />
         <ol className="grid gap-4 md:grid-cols-3">

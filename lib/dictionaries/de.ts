@@ -4,12 +4,14 @@ export const de: Dictionary = {
   meta: {
     title: "Nonnina – Ein Knopf für Oma. Ein gutes Gefühl für die ganze Familie.",
     description:
-      "Nonnina ist ein Sprachbegleiter für ältere Menschen, die zu Hause leben. Nonnina hört zu, spricht und erinnert an Wichtiges, jeden Tag. Wenn etwas nicht stimmt, weiß die Familie sofort Bescheid.",
+      "Ihre Eltern leben allein, Sie weit weg. Nonnina ist ein Sprachbegleiter auf einem Tablet mit einem Knopf — sie sprechen, Sie erhalten in Sekunden eine klare Nachricht. Kein Notrufdienst.",
   },
   skip: "Zum Inhalt springen",
   nav: {
+    problem: "Das Problem",
     how: "So funktioniert’s",
     safety: "Sicherheit",
+    why: "Warum wir",
     families: "Für Familien",
     helpers: "Für Helfende",
     faq: "FAQ",
@@ -28,7 +30,7 @@ export const de: Dictionary = {
     eyebrow: "Sprachbegleiter für ältere Menschen zu Hause",
     titleA: "Ein Knopf für Oma.",
     titleB: "Ein gutes Gefühl für die ganze Familie.",
-    lede: "Nonnina ist ein Sprachbegleiter für ältere Menschen, die zu Hause leben. Nonnina hört zu, spricht und erinnert an Wichtiges, jeden Tag. Wenn etwas nicht stimmt, weiß die Familie sofort Bescheid.",
+    lede: "Ihre Eltern leben allein. Sie wohnen weit weg. Anrufe und WhatsApp zeigen nicht, wenn etwas nicht stimmt. Nonnina ist ein Sprachbegleiter auf einem Tablet mit einem Knopf — Ihre Eltern sprechen, Sie bekommen in Sekunden eine klare Nachricht.",
     cta: "Auf die Warteliste",
     cta2: "Live-Demo ausprobieren",
     trust: ["Kein Smartphone nötig", "Deutsch & Italienisch", "Daten in der EU"],
@@ -39,9 +41,9 @@ export const de: Dictionary = {
     imageAlt: "Zwei ältere Frauen halten sich an den Händen",
   },
   portals: {
-    eyebrow: "Hier geht’s los",
-    title: "Wo möchten Sie beginnen?",
-    lede: "Nonnina hat für alle in der Familie einen Platz. Wählen Sie Ihren.",
+    eyebrow: "Zugang zum Produkt",
+    title: "Sie wissen schon, wer Sie sind?",
+    lede: "Direkt zum Seniorinnen-Bildschirm, zur Familien-App oder zum Helfer-Marktplatz.",
     items: [
       {
         key: "senior",
@@ -78,6 +80,39 @@ export const de: Dictionary = {
     sub: "für Senioren",
   },
   strip: ["Entwickelt in Stuttgart", "Daten in der EU", "Spricht Deutsch und Italienisch", "Kostenlos im Pilotprojekt"],
+  problem: {
+    eyebrow: "Für wen wir bauen",
+    title: "Sie lieben sie. Sie können nicht jeden Tag da sein.",
+    lede: "Angehörige zwischen 40 und 60 mit einem Elternteil 70+, der allein zu Hause lebt. Heute erfahren Sie oft zu spät — oder gar nicht.",
+    pains: [
+      { title: "Distanz", body: "Telefonate zeigen keine Stimmung, keine Stürze, keine vergessenen Tabletten." },
+      { title: "Apps fallen weg", body: "Die meisten Eltern haben Smartphones nie gelernt. Sie brauchen einen großen Knopf und eine geduldige Stimme." },
+      { title: "Kleines wird groß", body: "Briefe, Einkauf, Fernsehen: Pflege hört es täglich, die Familie bleibt außen vor." },
+    ],
+    quote: "Im November 2026 haben wir mit drei Pflegeorganisationen in Stuttgart gesprochen und Nonnina danach ausgerichtet.",
+  },
+  why: {
+    eyebrow: "Warum Nonnina, warum jetzt",
+    title: "Sprach-KI mit Leitplanken, mit Pflege gemacht.",
+    lede: "Wir liefern auf Vercel und Supabase in der EU. Notfälle folgen festen Regeln im Code, nicht dem Bauchgefühl des Modells.",
+    items: [
+      {
+        kicker: "Wie wir bauen",
+        title: "Ein Bildschirm für Seniorinnen, eine App für die Familie",
+        body: "Stimme, Meldungen und Hilfsanfragen in einem Kreislauf. Ohne API-Schlüssel läuft alles im Demo-Modus weiter.",
+      },
+      {
+        kicker: "Wie wir vorgehen",
+        title: "Pilot in Stuttgart, dann Deutschland und Italien",
+        body: "Zuerst Familien auf der Warteliste, jede Woche Live-Demos, Feedback von Pflegediensten im Produkt.",
+      },
+      {
+        kicker: "Was wir nie tun",
+        title: "Ehrliche Grenzen",
+        body: "Kein Notrufdienst — Nonnina ruft nie die 112. DSGVO: nur Kurz-Zusammenfassungen, keine Sprachaufnahmen.",
+      },
+    ],
+  },
   features: {
     eyebrow: "Was Nonnina kann",
     title: "Das Wichtigste auf einem Knopf.",
@@ -210,7 +245,7 @@ export const de: Dictionary = {
     submit: "Auf die Warteliste",
     submitting: "Wird gesendet …",
     successTitle: "Sie stehen auf der Liste.",
-    successBody: "Vielen Dank. Wir schreiben Ihnen, sobald das Pilotprojekt startet.",
+    successBody: "Vielen Dank. Schauen Sie im Postfach nach einer kurzen Bestätigung. Wir schreiben, sobald das Pilotprojekt startet.",
     duplicate: "Diese E-Mail-Adresse steht schon auf der Warteliste. Danke!",
     error: "Das hat leider nicht geklappt. Bitte versuchen Sie es erneut.",
     invalidEmail: "Bitte geben Sie eine gültige E-Mail-Adresse ein.",

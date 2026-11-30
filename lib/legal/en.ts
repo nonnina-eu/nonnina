@@ -174,12 +174,12 @@ export const docs: Record<LegalDocId, LegalDoc> = {
             table: {
               head: ["Name", "Purpose", "Type", "Duration"],
               rows: [
-                ["nonnina-locale", "Remembers the language you chose (English, German or Italian)", "Functional, first-party", "1 year"],
+                ["nonnina-locale", "Remembers the language you chose (Italian, English or Romanian)", "Functional, first-party", "1 year"],
                 ["nonnina-consent", "Remembers your choice in the cookie notice, so it is not shown again", "Necessary, first-party", "1 year"],
               ],
             },
           },
-          "nonnina-locale is set only when you pick a language in the EN · DE · IT switcher and contains nothing but the language code. nonnina-consent is set when you answer the cookie notice and contains only \"all\" or \"necessary\".",
+          "nonnina-locale is set only when you pick a language in the IT · EN · RO switcher and contains nothing but the language code. nonnina-consent is set when you answer the cookie notice and contains only \"all\" or \"necessary\".",
         ],
       },
       {

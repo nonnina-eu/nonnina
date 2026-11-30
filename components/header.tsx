@@ -39,11 +39,10 @@ export function Header({ t, locale }: { t: Dictionary["nav"]; locale: Locale }) 
   }, [open]);
 
   const links = [
+    { href: "#problem", label: t.problem },
     { href: "#how", label: t.how },
-    { href: "/senior", label: t.seniors },
-    { href: "/app", label: t.familyArea },
-    { href: "/helpers", label: t.marketplace },
-    { href: "/helpers/join", label: t.join },
+    { href: "#example", label: t.families },
+    { href: "#safety", label: t.safety },
     { href: "#faq", label: t.faq },
   ];
 
@@ -64,8 +63,7 @@ export function Header({ t, locale }: { t: Dictionary["nav"]; locale: Locale }) 
         </nav>
         <div className="flex items-center gap-2 sm:gap-3">
           <LanguageSwitcher current={locale} label={t.language} className="hidden sm:inline-flex" />
-          <Link href="/demo" className="btn btn-ink btn-sm hidden md:inline-flex">{t.demo}</Link>
-          <a href="#waitlist" className="btn btn-outline btn-sm hidden xl:inline-flex">{t.cta}</a>
+          <a href="#waitlist" className="btn btn-ink btn-sm hidden sm:inline-flex">{t.cta}</a>
           <button
             ref={btnRef}
             type="button"
@@ -90,10 +88,7 @@ export function Header({ t, locale }: { t: Dictionary["nav"]; locale: Locale }) 
           )}
           <div className="mt-3 flex flex-wrap items-center justify-between gap-3">
             <LanguageSwitcher current={locale} label={t.language} />
-            <div className="flex gap-2">
-              <Link href="/demo" className="btn btn-ink btn-sm">{t.demo}</Link>
-              <a href="#waitlist" onClick={() => setOpen(false)} className="btn btn-outline btn-sm">{t.cta}</a>
-            </div>
+            <a href="#waitlist" onClick={() => setOpen(false)} className="btn btn-ink btn-sm">{t.cta}</a>
           </div>
         </nav>
       </div>

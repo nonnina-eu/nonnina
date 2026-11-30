@@ -18,7 +18,8 @@ import { updateSession } from "@/lib/supabase/middleware";
  * - The automatic redirect sets no cookie: it is recomputed from the browser on each visit,
  *   so the only cookie is the one the visitor asks for (see the cookie policy).
  */
-const LOCALES = ["en", "de", "it"];
+const LOCALES = ["it", "en", "ro"];
+const DEFAULT_LOCALE = "it";
 const LOCALE_COOKIE = "nonnina-locale";
 const DEMO_COOKIE = "nonnina_family";
 const PRODUCT_ROOTS = new Set(["app", "auth", "demo", "family", "helpers", "login", "senior"]);
@@ -64,9 +65,9 @@ async function productMiddleware(request: NextRequest, first: string) {
 function localeMiddleware(request: NextRequest, first: string) {
   const { pathname } = request.nextUrl;
 
-  if (first === "en") {
+  if (first === "it" || first === "de") {
     const url = request.nextUrl.clone();
-    url.pathname = pathname.replace(/^\/en/, "") || "/";
+    url.pathname = pathname.replace(/^\/(it|de)/, "") || "/";
     return NextResponse.redirect(url, 308);
   }
   if (LOCALES.includes(first)) return withLocale(request, first);
@@ -74,7 +75,7 @@ function localeMiddleware(request: NextRequest, first: string) {
   if (pathname === "/") {
     const saved = request.cookies.get(LOCALE_COOKIE)?.value;
     const preferred = saved && LOCALES.includes(saved) ? saved : preferredLocale(request.headers.get("accept-language"));
-    if (preferred && preferred !== "en") {
+    if (preferred && preferred !== DEFAULT_LOCALE) {
       const url = request.nextUrl.clone();
       url.pathname = `/${preferred}`;
       return NextResponse.redirect(url, 307);
@@ -82,8 +83,8 @@ function localeMiddleware(request: NextRequest, first: string) {
   }
 
   const url = request.nextUrl.clone();
-  url.pathname = `/en${pathname}`;
-  return NextResponse.rewrite(url, { request: { headers: localeHeaders(request, "en") } });
+  url.pathname = `/${DEFAULT_LOCALE}${pathname}`;
+  return NextResponse.rewrite(url, { request: { headers: localeHeaders(request, DEFAULT_LOCALE) } });
 }
 
 /** Exposes the locale to server components (used by the localized 404 page). */

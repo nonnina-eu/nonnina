@@ -1,21 +1,21 @@
 import type { Metadata } from "next";
 import { localePath, type Locale } from "@/lib/i18n";
 import { pageAlternates } from "@/lib/site";
-import * as de from "./de";
 import * as en from "./en";
 import * as it from "./it";
+import * as ro from "./ro";
 import type { LegalChrome, LegalDoc, LegalDocId } from "./types";
 
 export { LEGAL_DOCS, type LegalBlock, type LegalDocId } from "./types";
 export { operator, operatorIsComplete } from "./operator";
 
-const content: Record<Locale, { chrome: LegalChrome; docs: Record<LegalDocId, LegalDoc> }> = { en, de, it };
+const content: Record<Locale, { chrome: LegalChrome; docs: Record<LegalDocId, LegalDoc> }> = { it, en, ro };
 
 export function getLegal(locale: Locale) {
   return content[locale];
 }
 
-/** "/privacy", "/de/privacy", "/it/privacy". */
+/** "/privacy", "/en/privacy", "/ro/privacy". */
 export function legalPath(locale: Locale, doc: LegalDocId): string {
   const home = localePath(locale);
   return `${home === "/" ? "" : home}/${doc}`;

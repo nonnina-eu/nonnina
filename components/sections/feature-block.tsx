@@ -22,7 +22,7 @@ interface Props {
 export function FeatureBlock({ id, eyebrow, title, lede, points, image, card, cta, reverse = false, tone = "bg-latte", aspect = "aspect-[4/4.3]" }: Props) {
   const headingId = id ? `${id}-title` : undefined;
   return (
-    <section id={id} className="wrap py-6 md:py-8" aria-labelledby={headingId}>
+    <section id={id} className="wrap scroll-mt-24 py-6 md:py-8" aria-labelledby={headingId}>
       <div className={cn("grid items-center gap-8 rounded-xl p-5 sm:p-8 md:grid-cols-2 md:gap-12 md:p-12", tone)}>
         <div className={cn("reveal", reverse && "md:order-2")}>
           <span className="eyebrow"><Spark className="size-3.5" />{eyebrow}</span>

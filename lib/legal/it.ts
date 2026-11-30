@@ -174,12 +174,12 @@ export const docs: Record<LegalDocId, LegalDoc> = {
             table: {
               head: ["Nome", "Scopo", "Tipo", "Durata"],
               rows: [
-                ["nonnina-locale", "Ricorda la lingua scelta (inglese, tedesco o italiano)", "Funzionale, di prima parte", "1 anno"],
+                ["nonnina-locale", "Ricorda la lingua scelta (italiano, inglese o rumeno)", "Funzionale, di prima parte", "1 anno"],
                 ["nonnina-consent", "Ricorda la tua risposta all'avviso sui cookie, così non viene mostrato di nuovo", "Necessario, di prima parte", "1 anno"],
               ],
             },
           },
-          "nonnina-locale viene impostato solo quando scegli una lingua con il selettore EN · DE · IT e contiene soltanto il codice della lingua. nonnina-consent viene impostato quando rispondi all'avviso sui cookie e contiene solo \"all\" o \"necessary\".",
+          "nonnina-locale viene impostato solo quando scegli una lingua con il selettore IT · EN · RO e contiene soltanto il codice della lingua. nonnina-consent viene impostato quando rispondi all'avviso sui cookie e contiene solo \"all\" o \"necessary\".",
         ],
       },
       {

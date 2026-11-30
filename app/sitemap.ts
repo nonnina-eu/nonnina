@@ -18,7 +18,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     url: absoluteUrl(l),
     lastModified: new Date(),
     changeFrequency: "weekly" as const,
-    priority: l === "en" ? 1 : 0.9,
+      priority: l === "it" ? 1 : 0.9,
     alternates: { languages: languageAlternates() },
   }));
   const helpers = [{ url: `${env.siteUrl()}/helpers`, lastModified: new Date(), changeFrequency: "daily" as const, priority: 0.8 }];

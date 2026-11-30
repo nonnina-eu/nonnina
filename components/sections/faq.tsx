@@ -5,7 +5,7 @@ import type { Dictionary } from "@/lib/i18n";
 /** Native <details>: accessible and works without JavaScript. */
 export function Faq({ t }: { t: Dictionary["faq"] }) {
   return (
-    <section id="faq" className="wrap py-16 md:py-24" aria-labelledby="faq-title">
+    <section id="faq" className="wrap scroll-mt-24 py-16 md:py-24" aria-labelledby="faq-title">
       <div className="grid gap-10 lg:grid-cols-[0.9fr_1.1fr]">
         <SectionHeading id="faq-title" eyebrow={t.eyebrow} title={t.title} />
         <div className="grid gap-3">

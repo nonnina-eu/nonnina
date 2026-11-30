@@ -11,11 +11,11 @@ export function absoluteUrl(locale: Locale, page = ""): string {
   return `${env.siteUrl()}${home === "/" ? "" : home}${page}`;
 }
 
-/** hreflang map (en, de, it, x-default) for one page; the home page when `page` is empty. */
+/** hreflang map (it, en, ro, x-default) for one page; the home page when `page` is empty. */
 export function languageAlternates(page = ""): Record<string, string> {
   const map: Record<string, string> = {};
   for (const l of locales) map[l] = absoluteUrl(l, page);
-  map["x-default"] = absoluteUrl("en", page);
+  map["x-default"] = absoluteUrl("it", page);
   return map;
 }
 

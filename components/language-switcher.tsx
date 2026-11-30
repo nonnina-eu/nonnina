@@ -3,10 +3,10 @@
 import { localePath, locales, LOCALE_COOKIE, type Locale } from "@/lib/i18n";
 import { cn } from "@/lib/utils";
 
-const NAMES: Record<Locale, string> = { en: "English", de: "Deutsch", it: "Italiano" };
+const NAMES: Record<Locale, string> = { it: "Italiano", en: "English", ro: "Română" };
 
 /**
- * EN · DE · IT. Plain links (crawlable); remembers the explicit choice in a cookie.
+ * IT · EN · RO. Plain links (crawlable); remembers the explicit choice in a cookie.
  * `path` keeps the visitor on the same page (e.g. "/privacy") when switching language.
  */
 export function LanguageSwitcher({ current, label, className, path = "" }: { current: Locale; label: string; className?: string; path?: string }) {
